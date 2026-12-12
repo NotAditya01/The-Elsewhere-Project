@@ -2,43 +2,58 @@
 
 ### *Everywhere is somewhere. Every room is a story. Every story has a door.*
 
-> 🕯️ *You've found the entrance. The rest is up to you.*
+> 🕯️ *There are places you stumble upon. And then there are places that seem to have been waiting for you.*
 
-**The Elsewhere Project** is an open-source, pixel-art exploration and puzzle adventure inspired by classic point-and-click games like *Uninvited* and *Shadowgate*.
+Somewhere beyond the familiar lies a building that doesn't quite make sense.
 
-Explore a mysterious building, investigate its rooms, interact with strange objects and characters, collect clues, and solve puzzles to uncover the stories hidden within its walls.
+Its corridors lead to forgotten rooms. Its doors hide stories that were never told. And somewhere within its walls, there are mysteries waiting to be uncovered.
 
-Built in **Unity and C#**, the project brings together game development, pixel art, puzzle design, storytelling, and sound design.
+**The Elsewhere Project** is an open-source narrative exploration and puzzle adventure inspired by classic point-and-click games like *Uninvited* and *Shadowgate*.
+
+Explore an unfamiliar building, examine its surroundings, interact with its inhabitants, collect objects, decipher strange clues, and piece together the stories left behind.
+
+But this isn't just about making a game.
+
+It's about building a place that others can get lost in, one room at a time.
 
 ---
 
-## 🚪 Inside the Building
+## 🚪 What Lies Beyond the Door?
 
-- **Exploration** — Navigate rooms and discover hidden details.
-- **Interaction** — Examine objects, collect items, and interact with characters.
-- **Puzzles** — Decode messages, connect clues, and find your way forward.
-- **Storytelling** — Uncover the history of the building through its rooms and inhabitants.
-- **World Building** — Create new rooms, environments, characters, and mysteries.
+- **Explore the Unknown** — Wander through unfamiliar rooms, forgotten spaces, and mysterious corners of the building.
+- **Examine Everything** — The smallest details might hold the biggest clues. Look closely.
+- **Uncover Stories** — Learn about the people who once occupied these spaces through objects, conversations, and observations.
+- **Solve the Unsolvable** — Decipher codes, discover hidden passages, and solve puzzles that reward curiosity.
+- **Create New Worlds** — Build rooms, floors, characters, and mysteries that expand the building beyond its original boundaries.
 
-## ⚙️ Under the Hood
+Every room has something to tell you. Whether you choose to listen is another matter.
 
-The project focuses on building reusable systems for a growing adventure game.
+## 🕯️ How We're Building It
 
-| Area        | What we're building                         |
-| ----------- | ------------------------------------------- |
-| Gameplay    | Point-and-click interactions and navigation |
-| Inventory   | Item collection and usage                   |
-| Dialogue    | Character conversations and descriptions    |
-| Puzzles     | Clues, conditions, and puzzle logic         |
-| Progression | Room and floor progression                  |
-| Audio       | Music, ambience, and sound effects          |
-| Visuals     | Pixel art, UI, and environment design       |
+The Elsewhere Project is developed in **Unity and C#**, with a focus on creating reusable systems that make it possible to expand the game without rebuilding everything from scratch.
 
-**Tech stack:** Unity · C#
+Some of the systems and creative areas we're exploring include:
+
+- 🎮 Point-and-click interaction and navigation
+- 🎒 Inventory and item management
+- 💬 Dialogue and character interactions
+- 🔍 Examination and environmental storytelling
+- 🧩 Puzzle logic and progression
+- 🎵 Music, ambience, and sound design
+- 🎨 Pixel art, UI/UX, and environment design
+- ⚙️ Reusable components and modular game systems
+
+The aim is to create a foundation that contributors can build upon, while leaving plenty of room for experimentation and creativity.
+
+### 🛠️ Development Setup
+
+The project is built using **Unity 6.7 LTS (6000.7.0f1)**.
+
+**All contributors must use this exact Unity Editor version** to avoid compatibility issues and keep the project consistent.
 
 ## 🗂️ Project Structure
 
-The repository contains a single Unity project.
+The repository contains a single Unity project. Its `Assets` directory is organised into the following folders:
 
 ```text
 The-Elsewhere-Project/
@@ -46,38 +61,60 @@ The-Elsewhere-Project/
 ├── Assets/
 │   ├── Animations/       # Animation assets
 │   ├── Audio/            # Music and sound effects
-│   ├── Contributors/     # Contributor introductions
+│   ├── Contributors/     # Community contributor introductions
 │   ├── Scenes/           # Game scenes
-│   ├── Scripts/          # C# scripts and systems
-│   ├── Settings/         # Unity settings
+│   ├── Scripts/          # C# scripts and game systems
+│   ├── Settings/         # Unity project settings and configurations
 │   ├── Sprites/          # Pixel art and visual assets
+│   └── TextMesh Pro/     # TextMesh Pro resources
 │
 └── README.md
 ```
 
-## 🕯️ Become a Contributor
+As development progresses, new folders and systems may be introduced when needed. The intention is to keep things organised, understandable, and easy for contributors to work with.
 
-The Elsewhere is built by a community of people with different interests and skills.
+## 🗝️ Become Part of the Story
 
-Contributions are welcome in:
+The Elsewhere Project is open source, and there's room for people with all kinds of interests and skills.
 
-- 💻 Game programming and systems
-- 🎨 Pixel art and UI/UX
-- 🧩 Puzzle and level design
-- ✍️ Storytelling and dialogue
-- 🎵 Music and sound design
-- 🧪 Testing and documentation
+You could contribute through:
 
-**New here?** Start with introducing yourself in the Contributors folder.
+- 💻 **Development** — Build systems, interactions, tools, and gameplay mechanics.
+- 🎨 **Art & UI/UX** — Create pixel art, environments, interfaces, and visual experiences.
+- 🧩 **Puzzle Design** — Come up with clever puzzles, clues, and unexpected solutions.
+- ✍️ **Writing** — Give rooms their stories, characters their voices, and the building its mysteries.
+- 🎵 **Audio** — Compose music, create sound effects, and shape the atmosphere.
+- 🧪 **Testing & Documentation** — Explore what's been built, find what isn't working, and help others understand the project.
 
-For other contributions, explore the open issues.
+You don't need to know everything before joining. You just need something you're curious about.
 
-## 🌒 Beyond the First Door
+### Getting Started
 
-The vision is to build a complete narrative adventure that can continue to grow through new rooms, floors, stories, and community contributions.
+1. Explore the repository and familiarise yourself with the project.
+2. Check the open issues to see what's being worked on.
+3. Read the contribution guidelines before making changes.
+4. Join the project and start creating!
 
-There are plenty of doors left unopened.
+If you're new here, begin with **A First Visit to the Elsewhere** and leave your name in the guestbook.
 
-**Will you open one?**
+### 📡 Communication
 
-### 🗝️ Welcome to The Elsewhere Project.
+Every building has its own way of keeping in touch.
+
+For questions, discussions, ideas, or help with your contributions, join us on **Discord**. It's the place to find fellow contributors, share progress, and figure things out together.
+
+## 🌒 There Is Always Another Door
+
+The long-term vision is to create a growing narrative adventure: a building filled with interconnected spaces, strange encounters, hidden stories, and puzzles waiting to be solved.
+
+But the building doesn't have to end with what we create today.
+
+New rooms. New characters. New mysteries. New interpretations of what lies behind each door.
+
+Every contributor brings something different to the project, and every contribution has the potential to become part of the world.
+
+> *You found the building.*
+>
+> *Now help us discover what's inside.*
+
+# 🕯️ Welcome to The Elsewhere.

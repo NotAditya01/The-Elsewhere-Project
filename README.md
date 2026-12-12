@@ -2,75 +2,82 @@
 
 ### *Everywhere is somewhere. Every room is a story. Every story has a door.*
 
-> 🕯️ **Somewhere beyond the familiar lies a place waiting to be explored.**
+> 🕯️ *You've found the entrance. The rest is up to you.*
 
-**The Elsewhere Project** is an open-source exploration and puzzle adventure inspired by classic point-and-click games like *Uninvited* and *Shadowgate*. Wander through a mysterious, seemingly endless building, uncover forgotten stories, discover hidden passages, and solve puzzles that challenge your curiosity.
+**The Elsewhere Project** is an open-source, pixel-art exploration and puzzle adventure inspired by classic point-and-click games like *Uninvited* and *Shadowgate*.
 
-The project brings together game development and creative world-building, with the goal of creating a growing collection of rooms, floors, mysteries, and escape-room experiences.
+Explore a mysterious building, investigate its rooms, interact with strange objects and characters, collect clues, and solve puzzles to uncover the stories hidden within its walls.
+
+Built in **Unity and C#**, the project brings together game development, pixel art, puzzle design, storytelling, and sound design.
 
 ---
 
-## 🧭 What Awaits?
+## 🚪 Inside the Building
 
-- 🚪 **Explore the Unknown** — Navigate strange rooms, forgotten spaces, and interconnected worlds.
-- 🧩 **Solve the Puzzles** — Crack codes, decipher clues, combine objects, and uncover secrets.
-- 📖 **Uncover Stories** — Piece together mysteries through conversations, observations, and discoveries.
-- 🏚️ **Build Your Own Rooms** — Design escape-room-style experiences with unique puzzles, environments, and narratives.
-- ⚙️ **Create Reusable Systems** — Develop mechanics and tools that make it easier to bring new worlds to life.
+- **Exploration** — Navigate rooms and discover hidden details.
+- **Interaction** — Examine objects, collect items, and interact with characters.
+- **Puzzles** — Decode messages, connect clues, and find your way forward.
+- **Storytelling** — Uncover the history of the building through its rooms and inhabitants.
+- **World Building** — Create new rooms, environments, characters, and mysteries.
 
-## 🛠️ What's Under the Hood?
+## ⚙️ Under the Hood
 
-The project is built in **Unity and C#**, with opportunities to explore:
+The project focuses on building reusable systems for a growing adventure game.
 
-- 🎮 Unity fundamentals and game development
-- 🧱 Modular architecture and reusable components
-- 🎒 Inventory and interaction systems
-- 💬 Dialogue and narrative systems
-- 🔐 Puzzle mechanics and state management
-- 💾 Save/load systems and game progression
-- 🎨 UI/UX, 2D art, and level design
-- 🎵 Music and sound design
+| Area        | What we're building                         |
+| ----------- | ------------------------------------------- |
+| Gameplay    | Point-and-click interactions and navigation |
+| Inventory   | Item collection and usage                   |
+| Dialogue    | Character conversations and descriptions    |
+| Puzzles     | Clues, conditions, and puzzle logic         |
+| Progression | Room and floor progression                  |
+| Audio       | Music, ambience, and sound effects          |
+| Visuals     | Pixel art, UI, and environment design       |
+
+**Tech stack:** Unity · C#
 
 ## 🗂️ Project Structure
 
-The repository is organised as a single Unity project, with shared systems and individual Wards.
+The repository contains a single Unity project.
 
 ```text
 The-Elsewhere-Project/
 │
 ├── Assets/
-│   ├── Scripts/           # Shared game systems
-│   ├── Prefabs/           # Reusable objects and UI
-│   ├── ScriptableObjects/ # Reusable game data
-│   ├── Art/               # Visual assets
-│   ├── Audio/             # Music and sound effects
-│   └── Wards/             # Floors, rooms, and stories
+│   ├── Animations/       # Animation assets
+│   ├── Audio/            # Music and sound effects
+│   ├── Contributors/     # Contributor introductions
+│   ├── Scenes/           # Game scenes
+│   ├── Scripts/          # C# scripts and systems
+│   ├── Settings/         # Unity settings
+│   ├── Sprites/          # Pixel art and visual assets
 │
-├── Documentation/         # Guides and documentation
 └── README.md
 ```
 
-Each **Ward** can contain multiple floors, with every floor made up of individual rooms. Shared systems live centrally, allowing new content to build upon existing functionality.
+## 🕯️ Become a Contributor
 
-## 🤝 Get Involved
+The Elsewhere is built by a community of people with different interests and skills.
 
-There's room for all kinds of contributions!
+Contributions are welcome in:
 
-- 💻 Game development and programming
+- 💻 Game programming and systems
+- 🎨 Pixel art and UI/UX
 - 🧩 Puzzle and level design
-- ✍️ Storytelling and dialogue writing
-- 🎨 2D art and UI/UX design
-- 🎹 Music and sound design
+- ✍️ Storytelling and dialogue
+- 🎵 Music and sound design
 - 🧪 Testing and documentation
 
-Take a look through the repository, familiarise yourself with its structure, and explore the contribution guidelines before getting started.
+**New here?** Start with introducing yourself in the Contributors folder.
 
-## 🌌 The Bigger Picture
+For other contributions, explore the open issues.
 
-The goal is to build a complete narrative adventure and a foundation that can keep growing through community-created content.
+## 🌒 Beyond the First Door
 
-New rooms. New floors. New mysteries. Entirely new places to get lost in.
+The vision is to build a complete narrative adventure that can continue to grow through new rooms, floors, stories, and community contributions.
 
-**There is always another door.**
+There are plenty of doors left unopened.
 
-### 🗝️ Welcome to The Elsewhere.
+**Will you open one?**
+
+### 🗝️ Welcome to The Elsewhere Project.

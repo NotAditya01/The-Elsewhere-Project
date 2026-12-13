@@ -1,0 +1,15 @@
+# Visitor Entry — Pravin G (@PRAVIN-952006)
+
+## 1. The Visitor — Who Are You?
+You can call me Pravin (GitHub: PRAVIN-952006). I'm an Integrated M.Tech CSE student at SSN College of Engineering, Chennai. I've mostly worked in programming, systems, and full-stack development, and I love digging into how games and interactive worlds are architected under the hood.
+
+## 2. The Player — What Do You Love?
+- Favourite game: God of War — the blend of tight, weighty combat with deeply grounded storytelling and seamless single-shot camera work is unforgettable.
+- Favourite gameplay mechanic: Environmental storytelling paired with responsive parry/combat feedback loops that reward mastering timing and spatial awareness.
+- Favourite soundtrack / composer: Bear McCreary's God of War score — the Norse choral themes and low brass instantly pull you back into the world.
+
+## 3. The Future — Anything You're Looking Forward To?
+I'm always keeping an eye on indie atmospheric exploration games and narrative mystery projects where sound design and lighting do the heavy lifting instead of cluttering the screen with UI.
+
+## 4. The Unexplained — Tell Us More
+I'm drawn to fictional worlds that leave deliberate gaps for the player to piece together—liminal architecture, quiet corridors, and strange notebooks left behind by previous visitors. Excited to explore The Elsewhere Project during OpenCode'26!

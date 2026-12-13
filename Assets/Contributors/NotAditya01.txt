@@ -1,0 +1,11 @@
+The Visitor
+Hey, call me Adii (Aditya Raj). I am a first-year B.Tech CSE (Cybersecurity) student in Pune. Most of my time goes into web apps, security stuff, and learning how systems work under the hood. Always down to tinker with creative side projects and open source.
+
+The Player
+I love games that feel atmospheric and reward curiosity instead of hand-holding. Tight environmental storytelling and crisp feedback loops (sound, lighting, small visual details) always stick with me longer than pure graphics.
+
+The Future
+Looking forward to more indie mystery and narrative-driven games that experiment with weird mechanics and strong art direction.
+
+The Unexplained
+Outside of college and CTFs/cybersecurity, I spend way too much time hopping between side projects, hackathons, and trying to figure out how things break (and how to fix them). Happy to leave a name in the guestbook here.

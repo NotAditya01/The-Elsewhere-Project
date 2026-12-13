@@ -1,0 +1,11 @@
+The Visitor
+Hey, call me Saurav. I am a B.Tech CSE student at KIIT, currently exploring web development and open source through OpenCode'26. Most of my time goes into JavaScript/TypeScript projects, and I am always curious about how systems work under the hood.
+
+The Player
+I love games that feel atmospheric and reward curiosity — tight environmental storytelling, crisp feedback loops, and small visual details stick with me longer than pure graphics.
+
+The Future
+Looking forward to more indie and narrative-driven games that experiment with unusual mechanics and strong art direction.
+
+The Unexplained
+Outside of college, I spend my time on side projects, hackathons, and trying to figure out how things break and how to fix them. Happy to leave a name in the guestbook here.

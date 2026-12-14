@@ -1,0 +1,20 @@
+Name: Jaynil Baman
+GitHub: bamanjaynil
+
+Programming Experience:
+I enjoy working with C++, Python, TypeScript, and systems programming, and I'm exploring open-source game and tool development during OpenCode'26.
+
+Favourite Game:
+Hollow Knight. I love its atmospheric world-building, tight movement and combat mechanics, and how much story it tells without heavy exposition.
+
+Favourite Gameplay Mechanic:
+Responsive movement and boss patterns that reward learning and precision over grinding.
+
+Favourite Game Soundtrack:
+"City of Tears" by Christopher Larkin from Hollow Knight.
+
+Upcoming Games:
+Hollow Knight: Silksong and indie metroidvanias with strong art direction.
+
+Creative Interests:
+Game engine internals, shaders, procedural generation, and open-source tooling.

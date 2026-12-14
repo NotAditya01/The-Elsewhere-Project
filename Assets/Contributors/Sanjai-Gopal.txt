@@ -1,0 +1,11 @@
+# The Visitor — Who Are You?
+Hi! I'm Sanjai Gopal (GitHub: Sanjai-Gopal). I enjoy programming, building interactive projects, and exploring game development and creative coding.
+
+# The Player — What Do You Love?
+I love atmospheric exploration and puzzle-driven games where every room hides a story and mechanics reward curiosity and careful observation.
+
+# The Future — Anything You're Looking Forward To?
+Looking forward to contributing to The Elsewhere Project and seeing all the community-built rooms and worlds come together during OpenCode '26!
+
+# The Unexplained — Tell Us More
+Excited to explore OpenCode '26, collaborate with other builders, and learn more about game systems, shaders, and interactive storytelling.

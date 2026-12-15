@@ -1,0 +1,17 @@
+1. Design Explanation
+
+Mainly focused on keeping the room as the biggest thing on screen since thats what you actually look at while playing, and kept the side UI darker so it doesnt distract from the scene.
+
+Grouped things by how you use them in a normal point and click game. Dialogue sits right under the room so you dont have to look away when someone talks, and all the action buttons sit together under the right panel. For contrast i used a dark teal background with warm amber on the active tab and selected button so its easy to tell whats picked even on a 640x360 screen.
+
+
+2. Interface Rationale
+
+Put the room top left with just the area name and a small hover label on the desk so it feels clean. The dialogue box goes right under it with Mara Vell's portrait on the left and her line next to it.
+
+The right panel stays the same size across all three tabs (Inventory, Solve, Map) so nothing jumps around when you click between them. Inventory has the 6 slots in a 2x3 grid, Solve just lists out the clues you found, and Map lets you pick a ward first and then shows the floors inside that same box with Up and Down buttons. Put the 6 actions in a 2x3 grid right below the panel to keep them seperate from the room and quick to click.
+
+
+3. Figma Link
+
+https://www.figma.com/design/nHxIUJ8f1iaUz3J8xw892Y
